@@ -11,8 +11,8 @@ Icons were added by Nerd Fonts 3.4.0, Copyright 2014 Ryan L McIntyre.
 Their licenses are listed in licenses/nerd-fonts-license-audit.md.
 
 Changes made to the original font files:
-- Renamed to Meslo Wide 105.
-- Widened the letterforms and the advance width by 5%.
+- Renamed to Meslo Wide 105 through Meslo Wide 110.
+- Widened the letterforms and the advance width by 5% to 10%, as the number in the name says.
 - Set the vertical metrics and the position of some punctuation to match Menlo.
 - Added 46 precomposed Vietnamese characters.
 - Rescaled tall icons to the new line height.

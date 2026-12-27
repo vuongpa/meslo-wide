@@ -9,14 +9,15 @@ Menlo, 5% wider. Letter height and line height stay the same as Menlo.
 - Adds the 46 precomposed Vietnamese characters that Menlo and Meslo lack (`ả ế ổ ủ` and so on).
 - Includes the Nerd Fonts icons.
 - Regular, Bold, Italic and Bold Italic.
+- [`fonts`](fonts) also has 106, 107, 108, 109 and 110, each widened by that much over Menlo.
 
 ## Install
 
-Download the four files in [`fonts`](fonts) and open them, or on macOS:
+Download the four files of one width from [`fonts`](fonts) and open them, or on macOS:
 
 ```sh
 git clone https://github.com/vuongpa/meslo-wide.git
-cp meslo-wide/fonts/*.ttf ~/Library/Fonts/
+cp meslo-wide/fonts/MesloWide105-*.ttf ~/Library/Fonts/
 ```
 
 Then select **Meslo Wide 105** in your terminal or editor. In VS Code:
